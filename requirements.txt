@@ -1,0 +1,8 @@
+netmiko>=4.4
+ntc-templates>=7.0
+# paramiko 5.x removed the SHA-1 key exchanges that old Cisco IOS/IOSv still requires.
+paramiko>=3.4,<5
+PyYAML>=6.0
+python-dotenv>=1.0
+requests>=2.31
+pytest>=8.0
