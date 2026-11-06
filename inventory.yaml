@@ -1,0 +1,12 @@
+# Source of truth #1: WHICH devices do we manage?
+# Use the management IPs of your GNS3 routers.
+devices:
+  - name: R1
+    host: 192.168.100.11
+    device_type: cisco_ios
+  - name: R2
+    host: 192.168.100.12
+    device_type: cisco_ios
+  - name: R3
+    host: 192.168.100.13
+    device_type: cisco_ios

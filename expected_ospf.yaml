@@ -1,0 +1,11 @@
+# Source of truth #2: WHAT should the network look like?
+# Neighbors are identified by OSPF router-ID (stable), not by IP or interface.
+R1:
+  - 2.2.2.2
+  - 3.3.3.3
+R2:
+  - 1.1.1.1
+  - 3.3.3.3
+R3:
+  - 1.1.1.1
+  - 2.2.2.2
