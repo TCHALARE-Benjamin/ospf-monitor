@@ -129,6 +129,3 @@ Full write-up: [docs/design-decisions.md](docs/design-decisions.md). Highlights:
 3. **Stage 3:** model-driven interfaces (RESTCONF / NETCONF with YANG), where TextFSM is no longer needed.
 4. **Stage 4:** orchestration and pipeline (Nornir or similar, plus CI deployment checks).
 
-## License
-
-MIT, see [LICENSE](LICENSE).
