@@ -32,8 +32,7 @@ dictionaries, compare with the intended state, and report only what deviates.
 
 ![Lab topology](docs/images/topology.svg)
 
-Full addressing table, GNS3 management-network setup and ready-to-paste router configs:
-[docs/lab-setup.md](docs/lab-setup.md) and [`lab/`](lab/).
+
 
 ## How it works
 
@@ -51,9 +50,6 @@ expected_ospf.yaml ┘ (Netmiko +      (JSON snapshot    (pure          ├─> 
 | `ospf_monitor/alerts.py` | Local logging plus optional webhook |
 | `ospf_monitor/__main__.py` | Orchestration: threads, snapshots, alert de-duplication, exit codes |
 
-### Example output
-
-_Illustrative format of the tool's output; real captures from the lab are in [docs/test-evidence.md](docs/test-evidence.md)._
 
 Healthy network:
 
@@ -108,7 +104,6 @@ Edit `inventory.yaml` (which devices) and `expected_ospf.yaml` (which neighbors 
 ## How it was verified
 
 * **Unit tests** run the parser and checker against real `show ip ospf neighbor` output fixtures, with the network replaced by a fake. CI runs them on Python 3.11, 3.12 and 3.13 for every push.
-* **Failure drills** in the live lab (link down, router off, wrong password, stuck adjacency, undeclared neighbor) with the observed output: [docs/test-evidence.md](docs/test-evidence.md).
 
 ## Design decisions and problems solved
 
